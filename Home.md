@@ -12,7 +12,12 @@ redirect_from:
 - "devSpecs/DataCatalog/specification"
 - "devSpecs/DataCatalog/specification/"
 - "/devSpecs/DataCatalog/"
+- "/profiles/DataCatalog/"
+
 name: DataCatalog
+
+previous_version: '0.3-DRAFT-2019_06_20'
+previous_release: '0.2-RELEASE-2019_06_14'
 
 status: release #revision replace with revision for next version
 spec_type: Profile
@@ -22,11 +27,17 @@ cross_walk_url: https://docs.google.com/spreadsheets/d/1kB_0vPm78oPZOE9wJWFvBnlU
 gh_tasks: https://github.com/BioSchemas/specifications/labels/type%3A%20DataCatalog
 live_deploy: /liveDeploys/
 
+
 parent_type: DataCatalog
 hierarchy:
 - Thing
 - CreativeWork
 - DataCatalog
+
+
+# spec_info content generated using GOWeb
+# DO NOT MANUALLY EDIT THE CONTENT
+spec_info:
 ```
 **NOTE** the devSpec and specification will have different headers; make sure you use the correct one.
 
