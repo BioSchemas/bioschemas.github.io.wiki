@@ -40,7 +40,7 @@ hierarchy:
 # DO NOT MANUALLY EDIT THE CONTENT
 spec_info:
 ```
-5. Paste the header into the yaml file you generated with GoWeb in step 3.
+5. Paste the header into the **top** of the yaml file you generated with GoWeb in step 3.
 
 6. Delete the redirects (i.e., `redirect_from` property and values) from the previous version of the profile. Save this.
 
