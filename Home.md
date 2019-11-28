@@ -106,4 +106,4 @@ DataCatalog:
     deprecated_date: "2019-11-28"
 ```
 
-14. Commit changes, push branch and create pull request.
+14. Commit changes, push branch and create a pull request.
