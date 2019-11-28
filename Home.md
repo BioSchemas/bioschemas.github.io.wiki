@@ -79,11 +79,11 @@ spec_info:
 </html>
 ```
 
-11. Rename the file using the value of the `version` property. I.e., if we have `version: 0.3-RELEASE-2019_07_01` the file will be called `0.3-RELEASE-2019_07_01.html`.
+12. Rename the file using the value of the `version` property. I.e., if we have `version: 0.3-RELEASE-2019_07_01` the file will be called `0.3-RELEASE-2019_07_01.html`.
 
-12. Move the specification version to `bioschemas.github.io > profiles > PROFILE_NAME` folder. So DataCatalog goes into `bioschemas.github.io > profiles > DataCatalog`.
+13. Move the specification version to `bioschemas.github.io > profiles > PROFILE_NAME` folder. So DataCatalog goes into `bioschemas.github.io > profiles > DataCatalog`.
 
-13. Now you must update the `bioschemas.github.io > _data > profile_versions.yaml` file. Each profile has a section like:
+14. Now you must update the `bioschemas.github.io > _data > profile_versions.yaml` file. Each profile has a section like:
 ```
 DataCatalog:
     name: "DataCatalog"
@@ -94,7 +94,7 @@ DataCatalog:
 If not deprecated you must change the values of `latest_publication` and/or `latest_release`:
 * If this is a new release: update the value of `latest_release` using the value of the `version` property from step 10. Finally, ensure `latest_publication` is blank.
 * If this is a new draft and there **is no** existing release, update the value of `latest_publication` using the value of the `version` property from step 10. Finally,  ensure `latest_release` is blank.
-* If this is a new draft and there **is an** existing release, update the value of `latest_publication` he value of the `version` property from step 10. Leave `latest_release` unchanged.
+* If this is a new draft and there **is an** existing release, update the value of `latest_publication` using the value of the `version` property from step 10. Leave `latest_release` unchanged.
 
 HOWEVER, if the profile is being deprecated leave the `latest_publication` and `latest_release` values unchanged. Instead, change the `status:  "active"` to `status: "deprecated"` and add a `deprecated_date` property. For example, if we deprecate the DataCatalog profile we get:
 ```
@@ -106,4 +106,4 @@ DataCatalog:
     deprecated_date: "2019-11-28"
 ```
 
-14. Commit changes, push branch and create a pull request.
+15. Commit changes, push branch and create a pull request.
