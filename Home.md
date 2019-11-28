@@ -39,7 +39,6 @@ hierarchy:
 # DO NOT MANUALLY EDIT THE CONTENT
 spec_info:
 ```
-**NOTE** the devSpec and specification will have different headers; make sure you use the correct one.
 
 4. In this header change the *status*. It should be either *release* or *revision*
 5. Make sure the *cross_walk_url* points to the current gDoc
