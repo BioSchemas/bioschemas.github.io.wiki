@@ -83,7 +83,7 @@ spec_info:
 
 12. Move the specification version to `bioschemas.github.io > profiles > PROFILE_NAME` folder. So DataCatalog goes into `bioschemas.github.io > profiles > DataCatalog`.
 
-13. Now you must update the `bioschemas.github.io > _data > profile_versions.yaml` file. Each Profile has a section like:
+13. Now you must update the `bioschemas.github.io > _data > profile_versions.yaml` file. Each profile has a section like:
 ```
 DataCatalog:
     name: "DataCatalog"
@@ -91,7 +91,7 @@ DataCatalog:
     latest_release: "0.3-RELEASE-2019_07_01"
     status: "active"
 ```
-You must change the values of `latest_publication` and/or `latest_release`:
+If not deprecated you must change the values of `latest_publication` and/or `latest_release`:
 * If the version just published is a draft, and there has been no release version, then change the `latest_publication` value to be that of the current `version` property. `latest_release` should be empty.
 * If the version just published is a release, then change the `latest_release` value to be that of the current `version` property. `latest_publication` should be empty.
 * If the version just published is a draft, and there has been a release version, then leave the `latest_release` unchanged, but update the `latest_publication` property to be the value of the current `version`.
